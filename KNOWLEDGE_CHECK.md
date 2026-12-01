@@ -14,4 +14,7 @@ Name the Lambda function from your screenshot. Why did Chalice create this funct
 
 **Your answer:**
 
-...
+The request is handled by `book-analyzer-dev`. Chalice created this separate
+function for the HTTP routes because `book-analyzer-dev-analyze_new_book` is an
+S3 event handler that runs when a new `.txt` object is uploaded, not when API
+Gateway receives a request.
